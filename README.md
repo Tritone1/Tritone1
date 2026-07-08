@@ -25,8 +25,14 @@ Computer Science Graduate from ELTE University
 - 💼 Completed a two-year software engineering internship  
 - 🚀 Interested in backend development, software architecture, and scalable web applications  
 - 🤝 Open to Junior Software Engineer and Full-Stack Developer opportunities
-
-
+**Technologies**
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
 **📌 Featured Projects**
 
 -🛒 E-Commerce Platform (Bachelor Thesis)
@@ -40,5 +46,6 @@ Solutions and implementations of common algorithms and data structures.
 
 **📫 Contact**
 
-Email: kanan.hli0@gmail.com
-LinkedIn: www.linkedin.com/in/kanan-huseynli-949706210
+📧 Email: <a href="mailto:kanan.hli0@gmail.com">kanan.hli0@gmail.com</a>
+
+💼 LinkedIn: https://linkedin.com/in/kanan-huseynli-949706210
