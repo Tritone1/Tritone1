@@ -77,7 +77,7 @@ A modern full-stack e-commerce platform built with:
 - Stripe Payments
 - AI-powered Product Assistant
 
-> 📂 Repository: *Coming Soon*
+> 📂 Repository: https://github.com/Tritone1/Thesis
 
 ---
 
