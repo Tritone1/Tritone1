@@ -42,5 +42,5 @@ Here are some ideas to get you started:
 
 📫 Contact
 
-Email
-LinkedIn
+Email: kanan.hli0@gmail.com
+LinkedIn: www.linkedin.com/in/kanan-huseynli-949706210
