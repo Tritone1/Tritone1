@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **Tritone1/Tritone1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +12,35 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+👋 Hi, I'm Kanan Huseynli
+
+🎓 Computer Science Graduate from ELTE University
+
+💻 Full-Stack Software Engineer
+
+🚀 Technologies
+
+• Java
+• C#
+• JavaScript
+• React
+• Next.js
+• Express.js
+• PostgreSQL
+• SQL
+• Git
+• Docker
+
+📌 Featured Projects
+
+🛒 E-Commerce Platform (Bachelor Thesis)
+
+🌾 Bagimdan Marketplace
+
+📚 Algorithms & Data Structures
+
+📫 Contact
+
+Email
+LinkedIn
