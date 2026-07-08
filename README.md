@@ -25,6 +25,7 @@ Computer Science Graduate from ELTE University
 - 💼 Completed a two-year software engineering internship  
 - 🚀 Interested in backend development, software architecture, and scalable web applications  
 - 🤝 Open to Junior Software Engineer and Full-Stack Developer opportunities
+  
 **Technologies**
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white)
