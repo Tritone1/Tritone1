@@ -13,8 +13,8 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-**👋 Hi, I'm Kanan Huseynli
-**
+**👋 Hi, I'm Kanan Huseynli**
+
 Computer Science Graduate from ELTE University
 
 💻 Full-Stack Software Engineer | Backend & Full-Stack Developer
