@@ -13,32 +13,29 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-👋 Hi, I'm Kanan Huseynli
+**👋 Hi, I'm Kanan Huseynli
+**
+Computer Science Graduate from ELTE University
 
-🎓 Computer Science Graduate from ELTE University
+💻 Full-Stack Software Engineer | Backend & Full-Stack Developer
 
-💻 Full-Stack Software Engineer
-
-🚀 Technologies
-
-• Java
-• C#
-• JavaScript
-• React
-• Next.js
-• Express.js
-• PostgreSQL
-• SQL
-• Git
-• Docker
+🚀 About Me
+  🎓 B.Sc. in Computer Science from ELTE University
+  🌍 Based in Azerbaijan
+  💼 Completed a two-year software engineering internship
+  🚀 Interested in backend development, software architecture, and scalable web applications
+  🤝 Open to Junior Software Engineer and Full-Stack Developer opportunities
 
 📌 Featured Projects
 
 🛒 E-Commerce Platform (Bachelor Thesis)
+A modern full-stack e-commerce platform built with Next.js, Express.js, PostgreSQL, JWT authentication, Stripe payments, and an AI-powered product assistant.
 
 🌾 Bagimdan Marketplace
+Marketplace connecting farmers with customers.
 
 📚 Algorithms & Data Structures
+Solutions and implementations of common algorithms and data structures.
 
 📫 Contact
 
