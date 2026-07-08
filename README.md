@@ -12,42 +12,104 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# 👋 Hi, I'm Kanan Huseynli
 
-**👋 Hi, I'm Kanan Huseynli**
+🎓 **Computer Science Graduate** from Eötvös Loránd University (ELTE)
 
-Computer Science Graduate from ELTE University
+💻 **Software Engineer | Full-Stack Developer**
 
-💻 Full-Stack Software Engineer | Backend & Full-Stack Developer
+---
 
-**🚀 About Me**
-- 🎓 B.Sc. in Computer Science from ELTE University  
-- 🌍 Based in Azerbaijan  
-- 💼 Completed a two-year software engineering internship  
-- 🚀 Interested in backend development, software architecture, and scalable web applications  
+## 🚀 About Me
+
+I'm a Computer Science graduate with two years of software engineering internship experience. I enjoy building scalable web applications and learning new technologies.
+
+- 🎓 B.Sc. in Computer Science (ELTE University)
+- 🌍 Based in Azerbaijan
+- 💼 Completed a two-year software engineering internship
+- 🚀 Interested in Backend Development, Software Architecture, and Full-Stack Development
 - 🤝 Open to Junior Software Engineer and Full-Stack Developer opportunities
-  
-**Technologies**
 
--![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
--![C#](https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white)
--![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
--![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs)
--![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs)
--![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql)
--![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
-**📌 Featured Projects**
+---
 
--🛒 E-Commerce Platform (Bachelor Thesis)
-  A modern full-stack e-commerce platform built with Next.js, Express.js, PostgreSQL, JWT     authentication, Stripe payments, and an AI-powered product assistant.
+## 🛠️ Tech Stack
 
--🌾 Bagimdan Marketplace
-Marketplace connecting farmers with customers.
+### Languages
 
--📚 Algorithms & Data Structures
-Solutions and implementations of common algorithms and data structures.
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-**📫 Contact**
+### Frontend
 
-📧 Email: <a href="mailto:kanan.hli0@gmail.com">kanan.hli0@gmail.com</a>
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-💼 LinkedIn: https://linkedin.com/in/kanan-huseynli-949706210
+### Backend
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens)
+
+### Database
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql)
+
+### Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+---
+
+## 📌 Featured Projects
+
+### 🛒 E-Commerce Platform (Bachelor Thesis)
+
+A modern full-stack e-commerce platform built with:
+
+- Next.js
+- Express.js
+- PostgreSQL
+- JWT Authentication
+- Stripe Payments
+- AI-powered Product Assistant
+
+> 📂 Repository: *Coming Soon*
+
+---
+
+### 🌾 Bagimdan Marketplace
+
+A marketplace platform connecting farmers with customers through a modern web application.
+
+> 📂 Repository: https://github.com/Tritone1/Bagimdan
+
+---
+
+### 📚 Algorithms & Data Structures
+
+Collection of algorithm implementations and data structure solutions created during university studies.
+
+> 📂 Repository: *Coming Soon*
+
+---
+
+## 📈 GitHub Stats
+
+![Kanan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Tritone1&show_icons=true&theme=github_dark)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Tritone1&layout=compact&theme=github_dark)
+
+---
+
+## 📫 Connect With Me
+
+📧 **Email:** <a href="mailto:kanan.hli0@gmail.com">kanan.hli0@gmail.com</a>
+
+💼 **LinkedIn:** https://www.linkedin.com/in/kanan-huseynli-949706210
+
+---
+⭐ Feel free to explore my repositories and connect with me!
