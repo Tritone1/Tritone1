@@ -1,115 +1,30 @@
-<!--
-**Tritone1/Tritone1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Kanan Huseynli
 
-Here are some ideas to get you started:
+**Software Engineer | Applied AI & LLM Integration**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-# 👋 Hi, I'm Kanan Huseynli
+Computer Science graduate from Eötvös Loránd University (ELTE), Budapest. I build full-stack applications and explore how generative AI and data engineering can solve practical business problems.
 
-🎓 **Computer Science Graduate** from Eötvös Loránd University (ELTE)
+## Technical interests and skills
 
-💻 **Software Engineer | Full-Stack Developer**
+- Applied AI: Google Gemini, OpenAI and Claude API integration, conversational applications, prompt engineering
+- Software development: Java, Python, TypeScript, JavaScript, SQL, React, Next.js, Node.js and Express
+- Data and engineering: PostgreSQL, Prisma, REST APIs, Git, Docker and automated testing
 
----
+## Featured projects
 
-## 🚀 About Me
+| Project | Highlights |
+| --- | --- |
+| [AI-integrated e-commerce thesis](https://github.com/Tritone1/Thesis) | Gemini-based shopping assistant, SQL-backed product retrieval, conversation management and AI endpoint tests |
+| [Haragedek](https://github.com/Tritone1/Haragedek) | Dining discovery, web and Expo clients, structured venue/deal data and merchant moderation |
+| [Broke to Millionaire](https://github.com/Tritone1/broke-to-millionaire) | Mobile life simulation using React Native and Expo |
+| [Mini Transport Tycoon](https://github.com/Nihat001/mini-transport-tycoon) | Java transport simulation, algorithmic routing and procedural generation |
+| [Bagimdan](https://github.com/Tritone1/Bagimdan) | Marketplace connecting farmers and customers |
+| [Mermer Art](https://github.com/Tritone1/mermer-az) | Commercial website and material portfolio |
 
-I'm a Computer Science graduate with two years of software engineering internship experience. I enjoy building scalable web applications and learning new technologies.
+## Currently exploring
 
-- 🎓 B.Sc. in Computer Science (ELTE University)
-- 🌍 Based in Azerbaijan
-- 💼 Completed a two-year software engineering internship
-- 🚀 Interested in Backend Development, Software Architecture, and Full-Stack Development
-- 🤝 Open to Junior Software Engineer and Full-Stack Developer opportunities
+Retrieval-augmented generation (RAG), vector search, LLM tool calling, AI evaluation, data pipelines, Databricks and Microsoft Fabric.
 
----
+Open to junior software engineering, applied AI and data engineering opportunities.
 
-## 🛠️ Tech Stack
-
-### Languages
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-### Frontend
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-### Backend
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens)
-
-### Database
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
----
-
-## 📌 Featured Projects
-
-### 🛒 E-Commerce Platform (Bachelor Thesis)
-
-A modern full-stack e-commerce platform built with:
-
-- Next.js
-- Express.js
-- PostgreSQL
-- JWT Authentication
-- Stripe Payments
-- AI-powered Product Assistant
-
-> 📂 Repository: https://github.com/Tritone1/Thesis
-
----
-
-### 🌾 Bagimdan Marketplace
-
-A marketplace platform connecting farmers with customers through a modern web application.
-
-> 📂 Repository: https://github.com/Tritone1/Bagimdan
-
----
-
-### 📚 Algorithms & Data Structures
-
-Collection of algorithm implementations and data structure solutions created during university studies.
-
-> 📂 Repository: *Coming Soon*
-
----
-
-## 📈 GitHub Stats
-
-![Kanan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Tritone1&show_icons=true&theme=github_dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Tritone1&layout=compact&theme=github_dark)
-
----
-
-## 📫 Connect With Me
-
-📧 **Email:** <a href="mailto:kanan.hli0@gmail.com">kanan.hli0@gmail.com</a>
-
-💼 **LinkedIn:** https://www.linkedin.com/in/kanan-huseynli-949706210
-
----
-⭐ Feel free to explore my repositories and connect with me!
+[LinkedIn](https://www.linkedin.com/in/kanan-huseynli-949706210) · [Email](mailto:kanan.hli0@gmail.com)
